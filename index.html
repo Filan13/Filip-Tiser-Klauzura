@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazeta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="kazeta">
+        <video id="kazetaVideo" autoplay muted playsinline>
+            <source src="Kazeta.MP4" type="video/mp4">
+        </video>
+    </section>
+
+    <main>
+        <div class="audioPlayer">
+
+            <button id="playButton">▶</button>
+        
+            <input
+                type="range"
+                id="timeline"
+                value="0"
+                min="0"
+                max="100"
+            >
+        
+            <audio id="audio">
+                <source src="klauzury.wav" type="audio/wav">
+            </audio>
+        
+        </div>
+        <div class="sliderContainer">
+
+            <button id="prevBtn">◀</button>
+        
+            <div class="card">
+        
+                <h1 id="cardTitle">O projektu</h1>
+        
+                <img id="cardImage" src="projekt.jpg" alt="Projekt">
+        
+                <p id="cardText">
+                    Tématem a inspirací pro mou klauzurní práci byli holubi a rytmus, který vzniká při jejich vrkání. Holuby jsem si vybral, protože mě v poslední době fascinují svými zvuky, jejich vzhledem a jejich chováním jak k lidem, tak k nim samotným. 
+                </p>
+        
+            </div>
+        
+            <button id="nextBtn">▶</button>
+        
+        </div>
+    </main>
+<script src="Javascript.js"></script>
+</body>
+</html>
